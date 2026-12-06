@@ -18,6 +18,8 @@ Lauren Tan の [pstack](https://github.com/cursor/plugins/tree/main/pstack) を�
 - `$pstack-sharpen 「一覧が遅いので直して」を、調査と検証まで伝わる依頼文にして`
 - `$pstack-reframe 設定変更を複数の画面に反映したい。どんな設計上の問題なのか整理して`
 
+- `$pstack-verify 一覧の並び順を変えて次のページへ進んでも維持されることを、繰り返し確認できる手順にして`
+
 ## 足す前に引く
 
 新しい分岐や抽象化を作る前に、既存の仕組みで要件を満たせるか、今回触る範囲から重複や不要な処理を取り除けるかを考えます。たとえば同じ表示条件を複数の画面が判定しているなら、さらに判定を増やす前に、既存の共通の判断箇所に寄せられるかを確かめます。判断の基準は、守るべき振る舞いを保ち、今後読む箇所や変更する箇所を減らせるかです。 [本家の原則](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-subtract-before-you-add/SKILL.md)
