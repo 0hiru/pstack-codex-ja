@@ -14,4 +14,8 @@ Lauren Tan の [pstack](https://github.com/cursor/plugins/tree/main/pstack) を�
 - `$pstack-perf 一覧を開くのが遅い。計測してボトルネックを直して`
 - `$pstack-resume このブランチを引き継いで、残りの検証を進めて`
 
+## 足す前に引く
+
+新しい分岐や抽象化を作る前に、既存の仕組みで要件を満たせるか、今回触る範囲から重複や不要な処理を取り除けるかを考えます。たとえば同じ表示条件を複数の画面が判定しているなら、さらに判定を増やす前に、既存の共通の判断箇所に寄せられるかを確かめます。判断の基準は、守るべき振る舞いを保ち、今後読む箇所や変更する箇所を減らせるかです。 [本家の原則](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-subtract-before-you-add/SKILL.md)
+
 Codex 単独でも実行できる手順です。原典の著作権と MIT ライセンスは [LICENSE](LICENSE) に記載しています。
